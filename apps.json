@@ -23,33 +23,28 @@
           {
             "width": 1290,
             "height": 2796,
-            "imageURL": "https:/stikdebug.xyz/IMG_1856.png"
+            "imageURL": "https:/stikdebug.xyz/1.png"
           },
           {
             "width": 1290,
             "height": 2796,
-            "imageURL": "https://stikdebug.xyz/IMG_1857.png"
+            "imageURL": "https://stikdebug.xyz/2.png"
           },
           {
             "width": 1290,
             "height": 2796,
-            "imageURL": "https://stikdebug.xyz/IMG_1858.png"
-          },
-          {
-            "width": 1290,
-            "height": 2796,
-            "imageURL": "https://stikdebug.xyz/IMG_1859.png"
+            "imageURL": "https://stikdebug.xyz/3.png"
           }
         ],
       },
       "versions": [
         {
-          "version": "2.1.0",
+          "version": "2.2.5",
           "date": "2025-07-29",
-          "localizedDescription": "Added app testing under advanced options and then advanced beta options.",
+          "localizedDescription": "Beta iOS 26 support and UI improvements.",
           "downloadURL": "https://stikdebug.xyz/adp",
-          "size": 6297379,
-          "buildVersion": "2"
+          "size": 7183053,
+          "buildVersion": "1"
         }
       ]
     }
