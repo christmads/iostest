@@ -39,11 +39,11 @@
       },
       "versions": [
         {
-          "version": "2.2.5",
-          "date": "2025-08-19",
+          "version": "2.2.7",
+          "date": "2025-08-22",
           "localizedDescription": "Beta iOS 26 support and UI improvements.",
           "downloadURL": "https://stikdebug.xyz/adp",
-          "size": 7183053,
+          "size": 7182472,
           "buildVersion": "1"
         }
       ]
